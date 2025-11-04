@@ -1,0 +1,40 @@
+# Временные файлы ОС
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+
+# Файлы редакторов/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Логи
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Файлы окружения (НИКОГДА не коммить!)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Резервные копии
+*.bak
+*.backup
+
+# Виртуальное окружение Python
+.venv/
+venv/
+env/
+
+# Файлы окружения (на всякий случай)
+.env
+
+# Вложенные git-репозитории
+**/.git/
